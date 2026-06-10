@@ -1,0 +1,117 @@
+*{
+    margin:0px;
+
+}
+body{
+  font-family: "Gabarito", sans-serif;
+
+}
+.navbar{
+    padding:10px;
+    display:flex;
+    justify-content:space-between;
+    border-bottom:solid 1px black;
+    gap:10px;
+    align-items:center;
+}
+.navbar-s1__title{
+    color:#A435F0;
+}
+.navbar-s2{
+    border:solid 1px black;
+    width:60%;
+    border-radius:50px;
+    display:flex;
+    gap:10px;
+    padding:5px;
+    align-items:center;
+}
+.navbar-s2 input{
+    width:100%;
+    border:none;
+    font-size:15px;
+}
+.navbar-s2 input:focus{
+    outline:none;
+}
+.navbar-s3{
+    display:flex;
+    gap:10px;
+    align-items:center;
+
+}
+.categories{
+    display:flex;
+    justify-content:space-around;
+    padding:10px;
+    border-bottom:solid 1px black;
+}
+.categories p{
+    background-color:#A435F0;
+    padding:10px;
+    border-radius:50px;
+    color:white;
+}
+.sale-image img{
+    width:100%;
+    height: 400px;
+}
+.recommended{
+    padding:10px;
+}
+.recommended-container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:space-between;
+    margin:5px;
+}
+.course-card{
+    width:300px;
+}
+.course-card img{
+    width:100%;
+    height:50%;
+}
+.topics{
+    padding:10px;
+}
+.topics-container{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    margin-top:5px;
+}
+.topics-container p{
+    padding:10px;
+    border:solid 1px gray;
+    flex-grow:1;
+    flex-basis:25%;
+
+}
+.popular{
+    padding:10px;
+}
+.popular-container{
+    display:flex;
+    justify-content:space-between;
+    margin:5px;
+    flex-wrap:wrap;
+}
+.footer{
+    padding:30px;
+    background-color:black;
+    color:white;
+}
+.footer-one{
+    display:flex;
+    gap:10px;
+}
+.footer-one p{
+    margin:10px;
+}
+.footer-two{
+    margin:10px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
